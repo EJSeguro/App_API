@@ -3,7 +3,7 @@ import 'dart:convert';
 import 'package:http/http.dart' as http;
 
 class PersonService {
-  static const String token ="25975|UYnxxcoqC6krIsXSDsDmPiksVUfdomdU";
+  static const String token ="26142|5PNiFbFNkGSCDUFWU4GcbCUqjAK7LeaA";
 
   static Future<Map<String, dynamic>?> generatePerson() async{
     try{

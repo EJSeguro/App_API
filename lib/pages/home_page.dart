@@ -1,5 +1,7 @@
 import 'package:api_alunos/pages/person_page.dart';
 import 'package:api_alunos/pages/validator_page.dart';
+import 'package:api_alunos/pages/cep_page.dart';
+import 'package:api_alunos/pages/email_page.dart';
 import 'package:flutter/material.dart';
 
 class HomePage extends StatelessWidget {
@@ -111,6 +113,92 @@ class HomePage extends StatelessWidget {
                     Expanded(
                       child: Text(
                         "Validar CPF",
+                        style: TextStyle(
+                          color: Colors.pinkAccent[100],
+                          fontSize: 18,
+                          fontWeight: FontWeight.bold,
+                        ),
+                      ),
+                    ),
+                    Icon(Icons.arrow_forward_ios, color: Colors.pinkAccent[100])
+                  ],
+                ),
+              ),
+            ),
+            GestureDetector(
+              onTap: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (context) => CepPage(),
+                  ),
+                );
+              },
+              child: Container(
+                width: double.infinity,
+                padding: EdgeInsets.all(20),
+                margin: EdgeInsets.only(bottom: 20),
+                decoration: BoxDecoration(
+                  color: Colors.white,
+                  borderRadius: BorderRadius.circular(15),
+                  boxShadow: [
+                    BoxShadow(
+                      color: Colors.grey.withOpacity(0.3),
+                      blurRadius: 8,
+                      offset: Offset(0, 4),
+                    ),
+                  ],
+                ),
+                child: Row(
+                  children: [
+                    Icon(Icons.verified, color: Colors.pinkAccent[100], size: 40),
+                    SizedBox(width: 20),
+                    Expanded(
+                      child: Text(
+                        "Validar CEP",
+                        style: TextStyle(
+                          color: Colors.pinkAccent[100],
+                          fontSize: 18,
+                          fontWeight: FontWeight.bold,
+                        ),
+                      ),
+                    ),
+                    Icon(Icons.arrow_forward_ios, color: Colors.pinkAccent[100])
+                  ],
+                ),
+              ),
+            ),
+            GestureDetector(
+              onTap: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (context) => EmailPage(),
+                  ),
+                );
+              },
+              child: Container(
+                width: double.infinity,
+                padding: EdgeInsets.all(20),
+                margin: EdgeInsets.only(bottom: 20),
+                decoration: BoxDecoration(
+                  color: Colors.white,
+                  borderRadius: BorderRadius.circular(15),
+                  boxShadow: [
+                    BoxShadow(
+                      color: Colors.grey.withOpacity(0.3),
+                      blurRadius: 8,
+                      offset: Offset(0, 4),
+                    ),
+                  ],
+                ),
+                child: Row(
+                  children: [
+                    Icon(Icons.person, color: Colors.pinkAccent[100], size: 40),
+                    SizedBox(width: 20),
+                    Expanded(
+                      child: Text(
+                        "Validar Email",
                         style: TextStyle(
                           color: Colors.pinkAccent[100],
                           fontSize: 18,

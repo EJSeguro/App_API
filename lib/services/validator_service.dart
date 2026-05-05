@@ -3,7 +3,7 @@ import 'dart:convert';
 import 'package:http/http.dart' as http;
 
 class ValidatorService {
-  static String token = "25975|UYnxxcoqC6krIsXSDsDmPiksVUfdomdU";
+  static String token = "26142|5PNiFbFNkGSCDUFWU4GcbCUqjAK7LeaA";
 
 
   static Future<bool> validateCPF(String cpf) async{
